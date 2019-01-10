@@ -13,7 +13,7 @@ An AVR compiler is needed to compile for AVR-based platforms such as osd-merkur 
 ```
 $ sudo apt-get install avr-libc binutils-avr gcc-avr gdb-avr simulavr avrdude
 ```
-## Clone OSD-Contiki
+## Clone Ardu-Contiki
 ```
 $ git clone https://github.com/osdomotics/ardu-contiki.git
 $ git submodule update --init --recursive
