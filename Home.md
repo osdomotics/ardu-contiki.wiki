@@ -2,7 +2,7 @@ Ardu-Contiki is an arduino like operating system for resource-constrained device
 
 Online presence:
 * GitHub repository: [https://github.com/osdomotics/ardu-contiki](https://github.com/osdomotics/ardu-contiki)
-* Web site: [OSD-Contiki](http://wiki.osdomotics.com)
+* Web site: [Ardu-Contiki](http://wiki.osdomotics.com)
 
 # **Documentation**
 ## Setting up Ardu-Contiki
