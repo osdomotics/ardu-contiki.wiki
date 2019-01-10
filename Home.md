@@ -6,7 +6,7 @@ Online presence:
 
 # **Documentation**
 ## Setting up Ardu-Contiki
-* [Native toolchain installation (Linux)](https://github.com/osdomotics/osd-contiki/wiki/Toolchain-installation-on-Linux)
+* [Native toolchain installation (Linux)](https://github.com/osdomotics/ardu-contiki/wiki/Toolchain-installation-on-Linux)
 
 ## Programming Ardu-Contiki
 * Repository structure
